@@ -1,7 +1,11 @@
+# Chain Replication
+
 [Leveraging Sharding in the Design of Scalable Replication Protocols](https://ymsir.com/papers/sharding-socc.pdf)
 
 [Byzantine Chain Replication](http://www.cs.cornell.edu/home/rvr/newpapers/opodis2012.pdf)
 
 [Chain Replication for Supporting High Throughput and Availability](http://www.cs.cornell.edu/home/rvr/papers/OSDI04.pdf)
 
-[RAFT](In Search of an Understandable Consensus Algorithm)
+# Consensus Algorithm
+
+[RAFT](https://raft.github.io/raft.pdf)
