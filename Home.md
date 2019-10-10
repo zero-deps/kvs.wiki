@@ -1,1 +1,1 @@
-Welcome to the kvs wiki!
+[[Docs|docs]]
