@@ -3,3 +3,5 @@
 [Byzantine Chain Replication](http://www.cs.cornell.edu/home/rvr/newpapers/opodis2012.pdf)
 
 [Chain Replication for Supporting High Throughput and Availability](http://www.cs.cornell.edu/home/rvr/papers/OSDI04.pdf)
+
+[RAFT](In Search of an Understandable Consensus Algorithm)
